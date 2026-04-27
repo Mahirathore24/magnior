@@ -1,0 +1,152 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', 'Poppins', sans-serif;
+  background:
+    radial-gradient(circle at 14% 10%, rgba(116, 230, 255, 0.10), transparent 24%),
+    radial-gradient(circle at 82% 12%, rgba(53, 92, 255, 0.12), transparent 24%),
+    radial-gradient(circle at 50% 0%, #0b1530 0%, #030712 45%, #02040a 100%);
+  color: #EAF4FF;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-fadeInUp {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.6s ease-out;
+}
+
+.animate-slideInRight {
+  animation: slideInRight 0.6s ease-out;
+}
+
+/* Glass morphism effect */
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-hover:hover {
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateY(-4px);
+  transition: all 0.3s ease;
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(135deg, #74E6FF 0%, #4AA2FF 55%, #355CFF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.site-glow {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(circle at 85% 10%, rgba(74, 162, 255, 0.15), transparent 32%),
+    radial-gradient(circle at 15% 70%, rgba(116, 230, 255, 0.12), transparent 40%);
+  pointer-events: none;
+}
+
+/* Scroll reveal system (5 effects) */
+.reveal {
+  opacity: 0;
+  transition: transform 0.55s ease, opacity 0.55s ease, filter 0.55s ease;
+  will-change: transform, opacity;
+}
+
+.reveal-up {
+  transform: translateY(36px);
+}
+
+.reveal-left {
+  transform: translateX(-40px);
+}
+
+.reveal-right {
+  transform: translateX(40px);
+}
+
+.reveal-zoom {
+  transform: scale(0.92);
+  filter: blur(2px);
+}
+
+.reveal-rotate {
+  transform: perspective(800px) rotateX(10deg) translateY(24px);
+}
+
+.revealed {
+  opacity: 1;
+  transform: none;
+  filter: none;
+}
+
+.lazy-section {
+  content-visibility: auto;
+  contain-intrinsic-size: 360px;
+}
+
+@media (max-width: 768px) {
+  .glass {
+    backdrop-filter: blur(2px);
+  }
+
+  .reveal {
+    transition: opacity 0.35s ease, transform 0.35s ease;
+  }
+}
+
+/* Smooth scroll for anchor links */
+:target {
+  scroll-margin-top: 80px;
+}
