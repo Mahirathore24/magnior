@@ -76,9 +76,20 @@ function DigitalMarketingPage() {
           <p className="text-muted mb-8 text-lg">
             Let's discuss how we can create a digital marketing strategy that drives growth and engagement for your business.
           </p>
-          <button className="px-8 py-4 bg-accent text-primary rounded-lg font-bold hover:bg-yellow-400 transition-all duration-300 hover:shadow-lg hover:shadow-accent/50">
-            Start Your Campaign
-          </button>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <a
+              href="/#contact"
+              className="px-8 py-4 bg-gradient-to-r from-cyan-500 via-sky-500 to-blue-600 text-white rounded-full font-semibold hover:brightness-110 transition-all duration-300 hover:shadow-lg hover:shadow-sky-400/30"
+            >
+              AI Talk
+            </a>
+            <a
+              href="/case-studies"
+              className="px-8 py-4 glass rounded-full font-semibold text-light hover:bg-accent/20 transition-all duration-300"
+            >
+              Case Studies
+            </a>
+          </div>
         </div>
       </section>
     </div>
