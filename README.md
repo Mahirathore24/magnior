@@ -222,3 +222,4 @@ For issues or improvements, refer to the component documentation in each file.
 # web-digital
 # magnior
 # magnior
+# magnior
