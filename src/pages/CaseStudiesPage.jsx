@@ -69,8 +69,13 @@ function CaseStudiesPage() {
             Explore how Magnion Technology Factory helped businesses scale, modernize, and grow through AI, software, branding, digital marketing, and digital transformation solutions.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a href="/#contact" className="ai-talk-button inline-flex items-center gap-2">
-              AI Talk
+            <a
+              href="https://cal.id/sakethram"
+              className="ai-talk-button inline-flex items-center gap-2"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Book a Call
               <FiArrowUpRight />
             </a>
             <a

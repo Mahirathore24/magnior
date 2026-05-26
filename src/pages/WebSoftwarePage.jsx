@@ -99,10 +99,12 @@ function WebSoftwarePage() {
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a
-              href="/#contact"
+              href="https://cal.id/sakethram"
               className="px-8 py-4 bg-gradient-to-r from-cyan-500 via-sky-500 to-blue-600 text-white rounded-full font-semibold hover:brightness-110 transition-all duration-300 hover:shadow-lg hover:shadow-sky-400/30"
+              target="_blank"
+              rel="noreferrer"
             >
-              AI Talk
+              Book a Call
             </a>
             <a
               href="/case-studies"

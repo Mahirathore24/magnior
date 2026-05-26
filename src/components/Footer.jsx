@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Mail, Phone, MapPin } from 'lucide-react';
-import { FiFacebook, FiInstagram, FiLinkedin, FiTwitter } from 'react-icons/fi';
+import { FiInstagram, FiLinkedin } from 'react-icons/fi';
 import BrandLogo from './BrandLogo';
 
 function Footer() {
@@ -16,16 +16,24 @@ function Footer() {
             </div>
             <p className="text-slate-600 text-sm">Magnion Technology Factory delivers intelligent digital solutions for modern businesses.</p>
             <div className="flex items-center gap-3 mt-4">
-              {[FiLinkedin, FiInstagram, FiTwitter, FiFacebook].map((Icon, idx) => (
-                <a
-                  key={idx}
-                  href="#"
-                  className="footer-icon"
-                  aria-label="Social link"
-                >
-                  <Icon size={16} />
-                </a>
-              ))}
+              <a
+                href="https://www.linkedin.com/company/magnion-technology-factory-mtf/"
+                className="footer-icon"
+                aria-label="LinkedIn"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <FiLinkedin size={16} />
+              </a>
+              <a
+                href="https://www.instagram.com/magniontechfactory/"
+                className="footer-icon"
+                aria-label="Instagram"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <FiInstagram size={16} />
+              </a>
             </div>
           </div>
 
@@ -37,7 +45,7 @@ function Footer() {
               <li><Link to="/services" className="footer-link">Services</Link></li>
               <li><Link to="/products" className="footer-link">Products</Link></li>
               <li><Link to="/case-studies" className="footer-link">Case Studies</Link></li>
-              <li><Link to="/contact" className="footer-link">Contact Us</Link></li>
+              <li><Link to="/case-studies" className="footer-link">Our Case Studies</Link></li>
             </ul>
           </div>
 
@@ -80,7 +88,7 @@ function Footer() {
           <div className="flex flex-col md:flex-row justify-between items-center text-slate-600 text-sm">
             <p>&copy; 2026 Magnion Technology Factory. All rights reserved.</p>
             <div className="flex space-x-6 mt-4 md:mt-0">
-              <Link to="/contact" className="footer-link">Contact</Link>
+              <Link to="/case-studies" className="footer-link">Our Case Studies</Link>
             </div>
           </div>
         </div>

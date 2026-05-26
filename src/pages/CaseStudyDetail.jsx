@@ -184,8 +184,13 @@ function CaseStudyDetail() {
           <h2 className="text-3xl md:text-4xl font-bold text-light mb-6">Ready to build your next success story?</h2>
           <p className="text-muted mb-8">Start a premium AI conversation with our strategy team.</p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a href="/#contact" className="ai-talk-button inline-flex items-center gap-2">
-              AI Talk
+            <a
+              href="https://cal.id/sakethram"
+              className="ai-talk-button inline-flex items-center gap-2"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Book a Call
             </a>
             <a
               href="/#contact"

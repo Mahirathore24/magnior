@@ -46,13 +46,20 @@ function ContactPage() {
             </div>
           </div>
           <div className="glass-premium rounded-2xl p-8 reveal reveal-right">
-            <h2 className="text-2xl font-semibold text-light mb-6">Get Free Consultation</h2>
+            <h2 className="text-2xl font-semibold text-light mb-6">Book a Call</h2>
             <form className="space-y-4">
               <input className="glass-card rounded-xl px-4 py-3 text-sm text-light w-full" placeholder="Name" />
               <input className="glass-card rounded-xl px-4 py-3 text-sm text-light w-full" placeholder="Email" />
               <input className="glass-card rounded-xl px-4 py-3 text-sm text-light w-full" placeholder="Phone" />
               <textarea className="glass-card rounded-xl px-4 py-3 text-sm text-light w-full h-28" placeholder="Message" />
-              <button type="button" className="primary-cta w-full">Get Free Consultation</button>
+              <a
+                href="https://cal.id/sakethram"
+                className="primary-cta w-full inline-flex items-center justify-center"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Book a Call
+              </a>
             </form>
           </div>
         </div>

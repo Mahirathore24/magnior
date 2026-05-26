@@ -91,9 +91,19 @@ function HomePage() {
 
   const testimonials = [
     {
-      name: 'Client Name',
-      role: 'Company',
-      quote: 'Magnion Technology Factory delivered a reliable, scalable solution that helped our business grow.'
+      name: 'Client',
+      role: 'Hospitality & Vacation Membership Industry',
+      quote: 'The team delivered a professional website that perfectly aligned with our business objectives. Their attention to detail, timely execution, and understanding of our requirements helped create a strong online presence for our brand.'
+    },
+    {
+      name: 'Client',
+      role: 'Industrial Consultancy & Training Industry',
+      quote: 'Working with the team was a seamless experience from start to finish. They understood our industry, provided valuable suggestions, and delivered a website that reflects our expertise while supporting our business goals.'
+    },
+    {
+      name: 'Client',
+      role: 'Professional Services Industry',
+      quote: 'We are pleased with the quality and professionalism demonstrated throughout the project. The website was designed with clarity, functionality, and user experience in mind.'
     }
   ];
 
@@ -157,14 +167,19 @@ function HomePage() {
             Magnion Technology Factory delivers AI-powered solutions, custom software, and digital marketing services that help businesses innovate, scale, and succeed.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
-            <Link to="/contact" className="ai-talk-button inline-flex items-center gap-2">
-              Get Free Consultation
-            </Link>
+            <a
+              href="https://cal.id/sakethram"
+              className="ai-talk-button inline-flex items-center gap-2"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Book a Call
+            </a>
             <Link
-              to="/contact"
+              to="/case-studies"
               className="glass rounded-full px-8 py-4 font-semibold text-light hover:bg-accent/20 transition-all duration-300"
             >
-              Contact Us
+              Our Case Studies
             </Link>
           </div>
         </ScrollReveal>
@@ -299,7 +314,7 @@ function HomePage() {
         </div>
       </section>
 
-      <section id="case-studies" className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-secondary/50 to-primary">
+      <section id="case-studies" className="py-20 px-4 sm:px-6 lg:px-8 case-studies-section">
         <div className="max-w-7xl mx-auto">
           <div className="reveal reveal-up mb-12 text-center">
             <h2 className="text-4xl md:text-5xl font-bold text-light mb-4">Case Studies</h2>
